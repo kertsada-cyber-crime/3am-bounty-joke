@@ -1,8 +1,8 @@
 # The 3AM Bounty Joke
 
-[![make.fun](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21/badge.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21)
-[![make.fun leaderboard](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21/leaderboard/badge.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21/leaderboard)
-[![make.fun submissions](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21/submissions/badge.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21)
+[![make.fun · u-irvan-motion-the-3am-bounty-joke-a6994c21](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-3am-bounty-joke-a6994c21)
+[![rank](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/kertsada-cyber-crime/3am-bounty-joke/rank.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-3am-bounty-joke-a6994c21)
+[![reward](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/kertsada-cyber-crime/3am-bounty-joke/reward.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-3am-bounty-joke-a6994c21)
 
 ## About
 
